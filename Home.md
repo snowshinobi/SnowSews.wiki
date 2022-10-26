@@ -1,5 +1,10 @@
 Welcome to the SnowSews wiki!
 
-Expected Skills:
+## Expected Skills:
+* baba
 
-Required Materials:
+## Required Materials:
+* baba
+
+## Crafter's Tips:
+* baba
