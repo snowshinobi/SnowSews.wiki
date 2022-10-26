@@ -3,8 +3,8 @@ This page explains how to make a stuffed shield bug.
 [picture of final product]
 
 ## Before We Start
-* Review the terms and techniques listed here. 
-* Gather all tools and materials listed here.
+* Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
+* Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
 * Print and cut out the following pattern pieces:
 [image of pattern pieces]
 Belly 
