@@ -3,7 +3,12 @@ This page explains how to make a stuffed shield bug.
 [picture of final product]
 
 ## Before We Start 
-Baba 
+* Review the terms and techniques listed here. 
+* Gather all tools and materials listed here.
+* Print and cut out the following pattern pieces.
+[image of pattern pieces]
 
 ## Instructions
-Baba
+1. Baba
+2. Baba
+3. Baba
