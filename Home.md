@@ -1,4 +1,4 @@
-Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly** patterns focus on **simple, cuddly shapes** that are ideal for a beginner and easily customizable for an advanced seamster.
+Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly** patterns focus on **simple, cuddly shapes** that are ideal for a beginner and easily customizable for a seasoned seamster.
 
 ## Expected Skills:
 * 
