@@ -6,7 +6,8 @@ Here are the terms and techniques to know before picking out a project:
 * **Backstitch:** This is the 
 * **Ladder Stitch:** baba
 
-## Required Materials
+## Required Tools and Materials
+All projects in this wiki require the following:
 * x1 Sewing needle
 * x1 Spool of thread
 * x1 Pair of scissors
