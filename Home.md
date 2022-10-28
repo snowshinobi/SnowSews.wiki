@@ -1,4 +1,4 @@
-Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly** patterns focus on **simple, cuddly shapes:** ideal for a beginner and easily customized by an seasoned crafter.
+Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly** patterns focus on **simple, cuddly shapes:** ideal for a beginner and easily customized by an seasoned crafter. [picture of a creature mid-creation?]
 
 ## Terms and Techniques
 Here are the terms and techniques to know before picking out a project:
