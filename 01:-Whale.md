@@ -12,16 +12,16 @@ Side Fin (side A and B)
 Tail Fin (side A and B)
 Body (side A and B)
 
-## Constructing a Whale
+## Steps
 1. Choose two fabrics for this project: one for the belly and one for the body of the whale. 
 [picture of two fabrics, labeled]
 2. Place the Belly pattern piece onto the belly fabric as close to the edge of the fabric as possible. Trace its outline using the marking tool. Set the belly fabric aside.
 [picture]
-3. Place the Body pattern piece onto the body fabric with Side A facing upwards. Arrange the pattern piece as close to the edge of the fabric as possible. Trace its outline using the marking tool.
+3. Place the Body pattern piece onto the body fabric with the text facing upwards. Arrange the pattern piece as close to the edge of the fabric as possible. Trace its outline using the marking tool.
 [picture]
-4. Flip the Body pattern piece over so that Side B is facing upwards. Arrange the pattern piece as close to the outline drawn in Step 3 as possible without overlapping. Trace its outline using the marking tool.
+4. Flip the Body pattern piece over so that the blank side is facing upwards. Arrange the pattern piece as close to the outline drawn in Step 3 as possible without overlapping. Trace its outline using the marking tool.
 [picture]
-5. Repeat Steps 3-4 using the Side Fin and Tail Fin pattern pieces. Outline two Side A shapes and two Side B shapes for each pattern piece.
+5. Repeat Steps 3-4 using the Side Fin and Tail Fin pattern pieces. Outline two text-side-up shapes and two blank-side-up shapes for each pattern piece.
 [picture]
 6. Cut out all fabric pieces.
 [picture]
