@@ -25,3 +25,11 @@ Body (side A and B)
 [picture]
 6. Cut out all fabric pieces.
 [picture]
+7. Baba
+8. Baba
+9. Baba
+10. Baba
+.....
+- include seam allowance measurement (~0.5cm?) and mention to BACKSTITCH (for strong seam that can take strain)
+- include pinning pieces together
+- include length of gap to leave for inserting stuffing
