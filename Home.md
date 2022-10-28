@@ -2,9 +2,9 @@ Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly
 
 ## Terms and Techniques
 Here are the terms and techniques to know before picking out a project:
-* **Seam Allowance:** Ba ba
-* **Backstitch:** This is the 
-* **Ladder Stitch:** baba
+* **Seam Allowance:** The distance between the edges of the fabric pieces and the lines of stitching that hold them together.
+* **Backstitch:** A stitch that overlaps onto itself to create a sturdy steam. The "scoop" method demonstrated in this [video](https://youtu.be/rZ_wVC84UmM) is the quickest method to create a backstitched seam.
+* **Ladder Stitch:** A stitch that neatly closes gaps in seams, such as the gap through which stuffing is added to a stuffed animal. This [video](https://youtu.be/c2B_fgEGMlM) demonstrates the ladder stitch.
 
 ## Required Tools and Materials
 All projects in this wiki require the following:
