@@ -1,5 +1,5 @@
 This page explains how to make a stuffed whale.
-![A blue whale in the ocean. Image taken from Wikipedia.](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/1920px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg)
+![Two photos of a whale stuffed animal made of felt. It has a yellow body and white belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/whale_plush_placeholder.png)
 [picture of final product]
 
 ## Before We Start
