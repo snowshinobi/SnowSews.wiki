@@ -1,6 +1,6 @@
 This page explains how to make a stuffed shield bug.
-![A green shield bug. Image taken from Wikipedia.](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Green_shield_bug_%28Palomena_prasina%29_3.jpg/1920px-Green_shield_bug_%28Palomena_prasina%29_3.jpg)
-[picture of final product]
+![A photo of a shield bug stuffed animal made of felt. It has a red body and green belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/shieldbug_plush_placeholder.png)
+^add neater pics
 
 ## Before We Start
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
