@@ -21,11 +21,11 @@ Body (side A and B)
 [picture]
 4. Flip the Body pattern piece over so that the blank side is facing upwards. Arrange the pattern piece as close to the outline drawn in Step 3 as possible without overlapping. Trace its outline using the marking tool.
 [picture]
-5. Repeat Steps 3-4 using the Side Fin and Tail Fin pattern pieces. Outline two text-side-up shapes and two blank-side-up shapes for each pattern piece.
+5. Repeat Steps 3-4 using the Side Fin and Tail Fin pattern pieces. Outline two text-side-up shapes and two blank-side-up shapes for each pattern piece. Label the text-side-up shapes with the number "1." Label the blank-side-up pieces with the number "2."
 [picture]
 6. Cut out all fabric pieces.
 [picture]
-7. Baba
+7. 
 8. Baba
 9. Baba
 10. Baba
