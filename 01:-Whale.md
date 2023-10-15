@@ -7,10 +7,10 @@ This page explains how to make a stuffed whale.
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
 * Print and cut out the following pattern pieces:
 [image of pattern pieces]
-Belly 
-Side Fin (side A and B)
-Tail Fin (side A and B)
-Body (side A and B)
+<p>Belly</p>
+<p>Side Fin (side A and B)</p>
+<p>Tail Fin (side A and B)</p>
+<p>Body (side A and B)</p>
 
 ## Steps
 1. Choose two fabrics for this project: one for the belly and one for the body of the whale. 
