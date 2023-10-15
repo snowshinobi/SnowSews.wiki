@@ -1,6 +1,6 @@
 This page explains how to make a stuffed whale.
 ![Two photos of a whale stuffed animal made of felt. It has a yellow body and white belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/whale_plush_placeholder.png)
-[picture of final product]
+^add neater pics
 
 ## Before We Start
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
