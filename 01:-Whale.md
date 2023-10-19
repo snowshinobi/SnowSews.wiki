@@ -2,15 +2,19 @@ This page explains how to make a stuffed whale.
 ![Two photos of a whale stuffed animal made of felt. It has a yellow body and white belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/whale_plush_placeholder.png)
 ^add neater pics
 
-## Before We Start
+## Before We Begin
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
 * Print and cut out the following pattern pieces:
+  * x4 fin pieces
+  * x4 tail pieces
+  * x2 body pieces
+  * x1 belly piece
+
 [image of pattern pieces]
-<p>Belly</p>
-<p>Side Fin (side A and B)</p>
-<p>Tail Fin (side A and B)</p>
-<p>Body (side A and B)</p>
+
+| **NOTE:** Example note |
+| ------ |
 
 ## Steps
 1. Choose two fabrics for this project: one for the belly and one for the body of the whale. 
