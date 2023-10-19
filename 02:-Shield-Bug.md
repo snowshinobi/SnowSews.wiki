@@ -14,6 +14,7 @@ This page explains how to make a stuffed shield bug.
 - x1 back piece
 
 | **NOTE:** Babababa      |
+---------
 
 ## Instructions
 1. 
