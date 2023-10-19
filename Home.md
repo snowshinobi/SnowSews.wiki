@@ -42,7 +42,6 @@ All projects in this wiki require the following:
   * x2 body pieces
   * x1 belly piece
 
-[image of pattern pieces]
 
 | **NOTE:** Example note |
 | ------ |
