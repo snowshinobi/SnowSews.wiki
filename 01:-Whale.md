@@ -16,7 +16,7 @@ This page explains how to make a stuffed whale.
 | **NOTE:** Example note |
 | ------ |
 
-## Steps
+## Let's Sew a Whale
 1. Choose two fabrics for this project: one for the belly and one for the body of the whale. 
 [picture of two fabrics, labeled]
 2. Place the Belly pattern piece onto the belly fabric as close to the edge of the fabric as possible. Trace its outline using the marking tool. Set the belly fabric aside.
