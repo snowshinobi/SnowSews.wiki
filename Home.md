@@ -15,7 +15,7 @@ All projects in this wiki require the following:
 * x1 Pair of scissors
 * x1 Marking tool (permanent marker, tailor's chalk, etc)
 * x10+ Pins (optional but recommended)
-* Soft fabric
+* ~2 yards of felt or other soft fabric
 * Stuffing
 
 ## Crafter's Tips
