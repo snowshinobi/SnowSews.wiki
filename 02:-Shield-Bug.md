@@ -15,8 +15,6 @@ This page explains how to make a stuffed shield bug.
 
 | Syntax      | Description |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
 
 ## Instructions
 1. 
