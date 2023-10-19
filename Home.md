@@ -21,6 +21,6 @@ All projects in this wiki require the following:
 
 * **Save on Fabric:** Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Stores like Jo-Ann sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add a new color/texture to your existing fabric stash.
 
-* **Fabric Efficiency:** Cut out each pattern piece and arrange them as close together as possible on your fabric. Reducing gaps between pieces means you have more fabric left for the next creature.
+* **Fabric Efficiency:** Cut out each pattern piece and arrange them as close together as possible on your fabric. Reducing gaps between pieces leaves more fabric for the next creature.
 
 * **Self-made Stuffing:** Hang onto all fabric scraps. These can be cut into coin-sized pieces and reused as stuffing. This [tutorial](https://youtu.be/Z2XuO_T49M8) by DinLife shows how to make a cylindrical drawstring bag that's perfect for holding scraps.
