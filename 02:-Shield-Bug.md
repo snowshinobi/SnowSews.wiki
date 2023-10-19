@@ -1,4 +1,4 @@
-This page explains how to make a stuffed shield bug.
+This page explains how to make a plush shield bug.
 ![Two photos of a shield bug stuffed animal made of felt. It has a red body and green belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/shieldbug_plush_placeholder.png)
 ^add neater pics
 
