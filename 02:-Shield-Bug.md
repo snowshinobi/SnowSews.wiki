@@ -6,11 +6,11 @@ This page explains how to make a plush shield bug.
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
 * Print and cut out the following pattern pieces:
-⋅⋅* x8 limb pieces
-⋅⋅* x6 limb pieces
-⋅⋅* x2 side pieces
-⋅⋅* x1 belly piece 
-⋅⋅* x1 back piece
+  * x8 limb pieces
+  * x6 limb pieces
+  * x2 side pieces
+  * x1 belly piece 
+  * x1 back piece
 [image of pattern pieces]
 
 | **NOTE:** Example note |
