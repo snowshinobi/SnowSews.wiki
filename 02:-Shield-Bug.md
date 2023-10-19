@@ -13,10 +13,7 @@ This page explains how to make a stuffed shield bug.
 - x2 side pieces
 - x1 back piece
 
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| **NOTE:** Babababa      |
 
 ## Instructions
 1. 
