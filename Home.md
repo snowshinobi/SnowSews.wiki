@@ -20,13 +20,13 @@ All projects in this wiki require the following:
 
 ## Crafter's Tips
 * REDUCE/REUSE/RECYCLE: Keep a bag of old clothing to reuse for stuffed animals.
-  * **Fabric to keep:** Fleece pajamas, flannel shirts, and other material that is soft and reversible.
-  * **Fabric to avoid:** Fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
+  * **Keep** fleece pajamas, flannel shirts, and other material that is soft and reversible.
+  * **Avoid** fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
 
   That said, give unconventional fabrics a try. They may surprise you.
 
-* **Save on Fabric:** Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Stores like Jo-Ann sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add a new color/texture to your existing fabric stash.
+* SAVE ON FABRIC: Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Stores like Jo-Ann sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add a new color/texture to your existing fabric stash.
 
-* **Fabric Efficiency:** Cut out each pattern piece and arrange them as close together as possible on your fabric. Reducing gaps between pieces leaves more fabric for the next creature.
+* FABRIC EFFICIENCY: Cut out each pattern piece and arrange them as close together as possible on your fabric. Reducing gaps between pieces leaves more fabric for the next creature.
 
-* **Self-made Stuffing:** Hang onto all fabric scraps. These can be cut into coin-sized pieces and reused as stuffing. This [tutorial](https://youtu.be/Z2XuO_T49M8) by DinLife shows how to make a cylindrical drawstring bag that's perfect for holding scraps.
+* SELF-MADE STUFFING: Hang onto all fabric scraps. These can be cut into coin-sized pieces and reused as stuffing. This [tutorial](https://youtu.be/Z2XuO_T49M8) by DinLife shows how to make a cylindrical drawstring bag that's perfect for holding scraps.
