@@ -1,4 +1,4 @@
-This page explains how to make a stuffed whale.
+This page explains how to sew a plush whale.
 ![Two photos of a whale stuffed animal made of felt. It has a yellow body and white belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/whale_plush_placeholder.png)
 ^add neater pics
 
@@ -16,7 +16,7 @@ This page explains how to make a stuffed whale.
 | **NOTE:** Example note |
 | ------ |
 
-## Let's Sew a Whale
+## Let's Make a Whale
 1. Choose two fabrics for this project: one for the belly and one for the body of the whale. 
 [picture of two fabrics, labeled]
 2. Place the Belly pattern piece onto the belly fabric as close to the edge of the fabric as possible. Trace its outline using the marking tool. Set the belly fabric aside.
