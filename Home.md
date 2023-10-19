@@ -20,7 +20,7 @@ All projects in this wiki require the following:
 
 ## Crafter's Tips
 * Reduce, Reuse, Recycle: Keep a bag of old clothing to reuse for stuffed animals.
-  * **Fabric to keep:** Fleece pajamas, flannel shirts, and other material that is soft and reversible.
+  * Fabric to keep: Fleece pajamas, flannel shirts, and other material that is soft and reversible.
   * **Fabric to avoid:** Fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
 
 
