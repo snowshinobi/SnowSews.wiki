@@ -64,7 +64,7 @@ This page explains how to make a plush shield bug.
 
 CLEAN UP FROM THIS POINT ON
 
-12. Sew the limb pieces together using a backstitch. Leave hole at slanted cut. You should have six limbs and two antennae. Remove the pins and return them to their container.
+12. Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leave ~0.25in of seam allowance. You should have six limbs and two antennae. Remove the pins and return them to their container.
 
 [ Picture ]
 
