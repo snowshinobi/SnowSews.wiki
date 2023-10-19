@@ -11,6 +11,7 @@ This page explains how to make a plush shield bug.
   * x2 side pieces
   * x1 belly piece 
   * x1 back piece
+
 [image of pattern pieces]
 
 | **NOTE:** Example note |
