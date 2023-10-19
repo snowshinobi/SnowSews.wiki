@@ -32,3 +32,17 @@ All projects in this wiki require the following:
 * **Fabric Efficiency:** Cut out each pattern piece and arrange them as close together as possible on your fabric. Reducing gaps between pieces leaves more fabric for the next creature.
 
 * **Self-made Stuffing:** Hang onto all fabric scraps. These can be cut into coin-sized pieces and reused as stuffing. This [tutorial](https://youtu.be/Z2XuO_T49M8) by DinLife shows how to make a cylindrical drawstring bag that's perfect for holding scraps.
+
+## Before We Begin
+* Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
+* Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
+* Print and cut out the following pattern pieces:
+  * x4 fin pieces
+  * x4 tail pieces
+  * x2 body pieces
+  * x1 belly piece
+
+[image of pattern pieces]
+
+| **NOTE:** Example note |
+| ------ |
