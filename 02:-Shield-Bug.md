@@ -20,37 +20,39 @@ This page explains how to make a plush shield bug.
 ## Let's Make a Bug
 1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Trace its outline using the marking tool. 
 
-[picture]
+[ Picture ]
 
 2. Place the Edge pattern onto the accent fabric with the side labeled "A" facing upwards and trace its outline using the marking tool.
 
-[picture]
+[ Picture ]
 
 3. Flip the Edge pattern over so that the blank side faces upwards. Trace its outline onto the accent fabric using the marking tool.
 
-[Picture]
+[ Picture ]
 
 4. Place the Limb pattern onto the accent fabric with the side labeled "A" facing upwards. Trace its outline using the marking tool. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
 
-[Picture]
+[ Picture ]
 
 5. Flip the Limb pattern over so that the blank side faces upwards. Trace its outline onto the accent fabric using the marking tool. Repeat this step until you have six limb pieces traced onto the accent fabric.
 
-[Picture] 
+[ Picture ] 
 
 6. Repeat Step 4 using the main fabric. Trace two extra Limb pieces. You should have five Limb pieces.
 
-[Picture?]
+[ Picture? ]
 
 7. Repeat Step 5 using the main fabric. Trace two extra Limb pieces. You should now have ten Limb pieces.
 
-[Picture?]
+[ Picture? ]
 
 8. Place the Back pattern onto the main fabric. Trace its outline using the marking tool.
 
-[Picture]
+[ Picture ]
 
 9. Place all pattern pieces into a flat plastic bag or envelope, folding the pieces to make them fit if needed. Label the envelope. 
+
+[ Picture ]
 
 10. Cut out all fabric pieces.
 
