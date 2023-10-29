@@ -5,8 +5,8 @@ Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly
 ## Terms and Techniques
 Here are the terms and techniques to know before picking out a project:
 * **Seam Allowance:** The distance between the edges of the fabric pieces and the lines of stitching that hold them together.
-  * Some patterns include the seam allowance in the pattern pieces, meaning the user traces the pattern pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern pieces.
-  * Some patterns do not include the seam allowance in the pattern pieces, meaning the user traces the pattern pieces and cuts them out with a margin of fabric added around the edges.
+  * Some patterns **include the seam allowance** in the pattern pieces, meaning the user traces the pattern pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern pieces.
+  * Some patterns **do not include the seam allowance** in the pattern pieces, meaning the user traces the pattern pieces and cuts them out with a margin of fabric added around the edges.
 
 | **NOTE:** All patterns in this repo have the seam allowance included. |
 | ----------- |
