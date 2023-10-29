@@ -6,13 +6,14 @@ This page explains how to make a plush stink bug.
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
   * Choose two fabrics for this project: a main color (for the body) and an accent color (for the belly, underside of the fins, and underside of the tail).
+![Stink bug tools and materials.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/Stinkbug_tools_and_mats.jpeg)
 * Print and cut out the [stink bug pattern pieces](https://github.com/snowshinobi/SnowSews/blob/main/StinkBugTemplates_10_28_2023.pdf).
   * x1 Limb piece
   * x1 Edge piece
   * x1 Belly piece 
   * x1 Back piece
 
-![Image of stink bug pattern pieces.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/Stinkbug_pattern_cut.jpg)
+![Stink bug pattern pieces cut out.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/Stinkbug_pattern_cut.jpg)
 
 | **NOTE:** Example note |
 | ----------- |
