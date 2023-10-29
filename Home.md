@@ -4,7 +4,11 @@ Stuffed animals? Difficult to make? Say it ain't so! These **handsewing-friendly
 
 ## Terms and Techniques
 Here are the terms and techniques to know before picking out a project:
-* **Seam Allowance:** The distance between the edges of the fabric pieces and the lines of stitching that hold them together.
+* **Seam Allowance:** The distance between the edges of the fabric pieces and the lines of stitching that hold them together. Some patterns include the seam allowance in the pattern pieces, meaning the user traces the pattern pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern pieces. Some patterns do not include the seam allowance in the pattern pieces, meaning the user traces the pattern pieces and cuts them out with a margin of fabric added around the edges.
+
+| **NOTE:** All patterns in this repo have the seam allowance included. |
+| ----------- |
+
 * **Backstitch:** A stitch that overlaps onto itself to create a sturdy seam. The "scoop" method demonstrated in this [video](https://youtu.be/rZ_wVC84UmM) is the quickest method to create a backstitched seam.
 * **Ladder Stitch:** A stitch that neatly closes gaps in seams, such as the gap through which stuffing is added to a stuffed animal. This [video](https://youtu.be/c2B_fgEGMlM) demonstrates the ladder stitch.
 
