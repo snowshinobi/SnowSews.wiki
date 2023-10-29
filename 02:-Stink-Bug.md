@@ -13,7 +13,7 @@ This page explains how to make a plush stink bug.
   * x1 Back piece
 
 ![Image of stink bug pattern pieces]
-(https://github.com/snowshinobi/SnowSews/blob/main/Stink_bug_pattern_cut_out.jpg)
+(https://raw.githubusercontent.com/snowshinobi/SnowSews/main/Stink%20bug%20-%20pattern%20cut%20out.jpg)
 
 | **NOTE:** Example note |
 | ----------- |
