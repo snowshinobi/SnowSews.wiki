@@ -12,7 +12,7 @@ Here are the terms and techniques to know before picking out a project:
 &nbsp; 
 
   <pre>
-  NOTE: All patterns in this wiki are net patterns.
+  ***NOTE:*** All patterns in this wiki are net patterns.
   </pre>
   ```
   NOTE: All patterns in this wiki are net patterns.
