@@ -19,10 +19,10 @@ This page explains how to make a plush stink bug.
 
 ## Let's Make a Bug
 These instructions are split into the following parts:
-* Preparing the Fabric
-* Sewing the Limbs
-* Sewing the Body
-* Finishing the Creature
+* [Preparing the Fabric](https://github.com/snowshinobi/SnowSews/wiki/02:-Stink-Bug#preparing-the-fabric)
+* [Sewing the Limbs](https://github.com/snowshinobi/SnowSews/wiki/02:-Stink-Bug#sewing-the-limbs)
+* [Sewing the Body](https://github.com/snowshinobi/SnowSews/wiki/02:-Stink-Bug#sewing-the-body)
+* [Finishing the Creature](https://github.com/snowshinobi/SnowSews/wiki/02:-Stink-Bug#finishing-the-creature)
 
 ## Preparing the Fabric
 1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Use the marking tool to trace it.
