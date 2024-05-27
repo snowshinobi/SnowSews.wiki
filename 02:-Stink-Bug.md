@@ -18,36 +18,37 @@ This page explains how to make a plush stink bug.
 | ----------- |
 
 ## Let's Make a Bug
-These instructions are split into three parts:
-* Part 1: Preparing the Fabric
-* Part 2: Sewing the Creature
+These instructions are split into the following parts:
+* Preparing the Fabric
+* Sewing the Creature
+* Finishing the Creature
 
-### Part 1: Preparing the Fabric
-1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Trace its outline using the marking tool. 
-
-[ Picture ]
-
-2. Place the Edge pattern onto the accent fabric with the side labeled "A" facing upwards and trace its outline using the marking tool.
+### Preparing the Fabric
+1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Use the marking tool to trace it.
 
 [ Picture ]
 
-3. Flip the Edge pattern over so that the blank side faces upwards. Trace its outline onto the accent fabric using the marking tool.
+2. Place the Edge pattern onto the accent fabric with the text facing upwards and use the marking tool to trace it.
 
 [ Picture ]
 
-4. Place the Limb pattern onto the accent fabric with the side labeled "A" facing upwards. Trace its outline using the marking tool. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
+3. Flip the Edge pattern over so that the blank side faces upwards. Use the marking tool to trace it.
 
 [ Picture ]
 
-5. Flip the Limb pattern over so that the blank side faces upwards. Trace its outline onto the accent fabric using the marking tool. Repeat this step until you have six limb pieces traced onto the accent fabric.
+4. Place the Limb pattern onto the accent fabric with the text facing upwards. Use the marking tool to trace it. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
+
+[ Picture ]
+
+5. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of limb pieces is six.
 
 [ Picture ] 
 
-6. Repeat Step 4 using the main fabric. Trace two extra Limb pieces. You should have five Limb pieces.
+6. Repeat Step 4 using the main fabric. Trace two extra Limb pieces.
 
 [ Picture? ]
 
-7. Repeat Step 5 using the main fabric. Trace two extra Limb pieces. You should now have ten Limb pieces.
+7. Repeat Step 5 using the main fabric. Trace two extra Limb pieces. You should have ten limb pieces total.
 
 [ Picture? ]
 
@@ -55,7 +56,7 @@ These instructions are split into three parts:
 
 [ Picture ]
 
-9. Place all pattern pieces into a flat plastic bag or envelope, folding the pieces to make them fit if needed. Label the envelope. 
+9. Place all pattern pieces into a flat plastic bag or envelope. If needed, fold the pieces to make them fit. Label the envelope with the name of the pattern and keep it with your sewing supplies.
 
 [ Picture ]
 
@@ -63,14 +64,20 @@ These instructions are split into three parts:
 
 [ Picture of all pattern pieces in an envelope + all pieces cut out and arranged together ]
 
-### Part 2: Sewing the Creature
-11. Pair up the Limb pieces so that each accent Limb piece has a matching main Limb piece. Pair up the remaining four main Limb pieces. These are the antenna of your bug. Place a pin in each pair of Limb pieces to hold them together.
+### Sewing the Creature
+1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antenna of your bug.
 
-[ Picture of all limb pieces paired up ]
+[Note: if you messed up drawing your limb pieces, make sure the drawn-on side is facing outwards. Picture]
+
+[ Picture of all limb/antennae pieces paired up ]
 
 CLEAN UP FROM THIS POINT ON
 
-12. Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leave ~0.25in of seam allowance. You should have six limbs and two antennae. Remove the pins and return them to their container.
+2. Select one of the leg pairs. Secure the two pieces of fabric together using a pin.
+
+3. Beginning at the slanted opening, sew halfway along the edge using a backstitch. leave ~4mm of seam allowance.
+
+Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leave ~0.25in of seam allowance. You should have six limbs and two antennae. Remove the pins and return them to their container.
 
 [ Picture ]
 
@@ -102,7 +109,10 @@ CLEAN UP FROM THIS POINT ON
 
 [ PICTURES VERY IMPORTANT, show at least 3 stages of inside-outing ]
 
-20. Fill the bug with stuffing. Plushness is up to you. Add buttons for eyes, if desired.
+### Finishing the Creature
+20. Fill the bug with stuffing. Plushness is up to you. 
+
+21. Add buttons for eyes, if desired.
 
 [ Pictures ] 
 
