@@ -18,6 +18,11 @@ This page explains how to make a plush stink bug.
 | ----------- |
 
 ## Let's Make a Bug
+These instructions are split into three parts:
+* Part 1: Preparing the Fabric
+* Part 2: Sewing the Creature
+
+### Part 1: Preparing the Fabric
 1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Trace its outline using the marking tool. 
 
 [ Picture ]
@@ -58,6 +63,7 @@ This page explains how to make a plush stink bug.
 
 [ Picture of all pattern pieces in an envelope + all pieces cut out and arranged together ]
 
+### Part 2: Sewing the Creature
 11. Pair up the Limb pieces so that each accent Limb piece has a matching main Limb piece. Pair up the remaining four main Limb pieces. These are the antenna of your bug. Place a pin in each pair of Limb pieces to hold them together.
 
 [ Picture of all limb pieces paired up ]
