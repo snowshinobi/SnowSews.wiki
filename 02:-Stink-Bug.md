@@ -24,7 +24,7 @@ These instructions are split into the following parts:
 * Sewing the Body
 * Finishing the Creature
 
-### Preparing the Fabric
+## Preparing the Fabric
 1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Use the marking tool to trace it.
 
 [ Picture ]
@@ -65,7 +65,7 @@ These instructions are split into the following parts:
 
 [ Picture of all pattern pieces in an envelope + all pieces cut out and arranged together ]
 
-### Sewing the Limbs
+## Sewing the Limbs
 1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antennae of your bug.
 
 [Note: if you messed up drawing your limb pieces, make sure the drawn-on side is facing outwards. Picture]
@@ -101,7 +101,7 @@ Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leav
 
 9. Repeat the steps in this section to sew the antennae pieces.
 
-### Sewing the Body
+## Sewing the Body
 
 [CLEAN UP FROM HERE}
 
@@ -129,7 +129,7 @@ Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leav
 
 [ PICTURES VERY IMPORTANT, show at least 3 stages of inside-outing ]
 
-### Finishing the Creature
+## Finishing the Creature
 20. Fill the bug with stuffing. Plushness is up to you. 
 
 21. Add buttons for eyes, if desired.
