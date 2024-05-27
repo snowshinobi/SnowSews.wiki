@@ -9,14 +9,10 @@ Here are the terms and techniques to know before picking out a project:
 * **SEAM ALLOWANCE:** The distance between the edges of the fabric pieces and the lines of stitching that hold them together.
   * **Net** or **flat** patterns include the seam allowance. This means the user traces the pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern.
   * Other patterns **do not include the seam allowance.** This means the user traces the pieces exactly and cuts them out with a margin of fabric added around the edges.
-  > <pre>NOTE: All patterns in this wiki are net patterns.</pre>
 
 <pre>
 NOTE: All patterns in this wiki are net patterns.
 </pre>
-
-  | **NOTE:** All patterns in this wiki are net patterns. |
-  | ----------- |
 
 * **BACKSTITCH:** A stitch that overlaps onto itself to create a sturdy seam. The "scoop" method demonstrated in this [video](https://youtu.be/rZ_wVC84UmM) is the quickest method to create a backstitched seam.
 * **LADDER STITCH:** A stitch that neatly closes gaps in seams, such as the gap through which stuffing is added to a stuffed animal. This [video](https://youtu.be/c2B_fgEGMlM) demonstrates the ladder stitch.
