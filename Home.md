@@ -10,6 +10,8 @@ Here are the terms and techniques to know before picking out a project:
   * **Net** or **flat** patterns include the seam allowance. This means the user traces the pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern.
   * Other patterns **do not include the seam allowance.** This means the user traces the pieces exactly and cuts them out with a margin of fabric added around the edges.
 ```baba
+baba
+bba
 ```
 
   | **NOTE:** All patterns in this wiki are net patterns. |
