@@ -29,8 +29,8 @@ All projects in this wiki require the following:
 * **REDUCE/REUSE/RECYCLE:** Keep a bag of old clothing to reuse for stuffed animals.
   * KEEP fleece pajamas, flannel shirts, and other material that is soft and reversible.
   * AVOID fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
-
-  That said, give unconventional fabrics a try. They may surprise you.
+| **NOTE:** That said, give unconventional fabrics a try. They may surprise you. |
+| ----------- |
 
 * **SAVE ON FABRIC:** Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Stores like Jo-Ann sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add new colors and textures to your fabric stash.
 
