@@ -8,8 +8,7 @@ Here are the terms and techniques to know before picking out a project:
   * **Net** or **flat** patterns include the seam allowance. This means the user traces the pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern.
   * Other patterns **do not include the seam allowance.** This means the user traces the pieces exactly and cuts them out with a margin of fabric added around the edges.
 
-
-
+***
 
   | **NOTE:** All patterns in this repo are net patterns. |
   | ----------- |
@@ -32,7 +31,7 @@ All projects in this wiki require the following:
 * **REDUCE/REUSE/RECYCLE:** Keep a bag of old clothing to reuse for stuffed animals.
   * KEEP fleece pajamas, flannel shirts, and other material that is soft and reversible.
   * AVOID fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
-
+> Baba
 | **NOTE:** That said, give unconventional fabrics a try. They may surprise you. |
 | ----------- |
 
