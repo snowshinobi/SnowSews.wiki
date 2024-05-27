@@ -20,7 +20,8 @@ This page explains how to make a plush stink bug.
 ## Let's Make a Bug
 These instructions are split into the following parts:
 * Preparing the Fabric
-* Sewing the Creature
+* Sewing the Limbs
+* Sewing the Body
 * Finishing the Creature
 
 ### Preparing the Fabric
@@ -64,28 +65,47 @@ These instructions are split into the following parts:
 
 [ Picture of all pattern pieces in an envelope + all pieces cut out and arranged together ]
 
-### Sewing the Creature
-1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antenna of your bug.
+### Sewing the Limbs
+1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antennae of your bug.
 
 [Note: if you messed up drawing your limb pieces, make sure the drawn-on side is facing outwards. Picture]
 
 [ Picture of all limb/antennae pieces paired up ]
 
-CLEAN UP FROM THIS POINT ON
+2. Select one of the leg pairs. Use a pin to keep the two pieces of fabric together.
 
-2. Select one of the leg pairs. Secure the two pieces of fabric together using a pin.
+3. Thread the needle. Beginning at the slanted opening, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
 
-3. Beginning at the slanted opening, sew halfway along the edge using a backstitch. leave ~4mm of seam allowance.
+[Tip: If you are unsure how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack you are comfortable with.]
+[Tip: When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing from the point where you left off.]
+
+[Picture]
+
+3. Beginning at the slanted end of the Limb pieces, sew halfway along the edge using a backstitch. Leave ~2mm of seam allowance.
 
 Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leave ~0.25in of seam allowance. You should have six limbs and two antennae. Remove the pins and return them to their container.
 
 [ Picture ]
 
-13. Attach safety pin (OH MENTION THE SAFETY PIN AT THE GATHERING MATERIALS SECTION) to tip of limb and shimmy it inside out. Repeat for all limbs and antennae.
+4. Attach a safety pin to inside of one of the Limb pieces, close the rounded tip. Make sure the head of the safety pin faces towards the slanted end.
+
+5. Continue sewing along the edge of the Limb pieces. Stop sewing when you reach the slanted end again. Tie a knot and cut the excess thread.
+
+6. Push the safety pin towards the slanted end, bunching up the fabric. Hold the safety pin with one hand and pull the bunched-up fabric in the opposite direction with the other hand. Slowly pull the leg piece inside out.
 
 [ Picture ] 
 
-14. Sew the ends of the Side pieces together using a backstitch. 
+7. Remove the safety pin from the inside-out leg piece. Rub the leg piece between your fingers until it lays flat.
+
+8. Repeat the steps in this section to sew the remaining leg pieces. 
+
+9. Repeat the steps in this section to sew the antennae pieces.
+
+### Sewing the Body
+
+[CLEAN UP FROM HERE}
+
+1. Sew the ends of the Side pieces together using a backstitch. 
 
 [ Picture ]
 
