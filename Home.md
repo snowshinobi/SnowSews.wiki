@@ -10,9 +10,8 @@ Here are the terms and techniques to know before picking out a project:
   * **Net** or **flat** patterns include the seam allowance. This means the user traces the pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern.
   * Other patterns **do not include the seam allowance.** This means the user traces the pieces exactly and cuts them out with a margin of fabric added around the edges.
 
-<pre>
-NOTE: All patterns in this wiki are net patterns.
-</pre>
+| **NOTE:** All patterns in this wiki are net patterns. |
+| ----------- |
 
 * **BACKSTITCH:** A stitch that overlaps onto itself to create a sturdy seam. The "scoop" method demonstrated in this [video](https://youtu.be/rZ_wVC84UmM) is the quickest method to create a backstitched seam.
 * **LADDER STITCH:** A stitch that neatly closes gaps in seams, such as the gap through which stuffing is added to a stuffed animal. This [video](https://youtu.be/c2B_fgEGMlM) demonstrates the ladder stitch.
@@ -33,9 +32,8 @@ All projects in this wiki require the following:
   * KEEP fleece pajamas, flannel shirts, and other material that is soft and reversible.
   * AVOID fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
 
-<pre>
-NOTE: That said, give unconventional fabrics a try. They may surprise you.
-</pre>
+| **NOTE:** That said, give unconventional fabrics a try. They may surprise you. |
+| ----------- |
 
 * **SAVE ON FABRIC:** Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Stores like Jo-Ann sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add new colors and textures to your fabric stash.
 
