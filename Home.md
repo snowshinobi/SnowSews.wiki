@@ -11,8 +11,8 @@ Here are the terms and techniques to know before picking out a project:
   * Other patterns **do not include the seam allowance.** This means the user traces the pieces exactly and cuts them out with a margin of fabric added around the edges.
 <br>
 
-    | **NOTE:** All patterns in this wiki are net patterns. |
-    | ----------- |
+  | **NOTE:** All patterns in this wiki are net patterns. |
+  | ----------- |
 
 * **BACKSTITCH:** A stitch that overlaps onto itself to create a sturdy seam. The "scoop" method demonstrated in this [video](https://youtu.be/rZ_wVC84UmM) is the quickest method to create a backstitched seam.
 * **LADDER STITCH:** A stitch that neatly closes gaps in seams, such as the gap through which stuffing is added to a stuffed animal. This [video](https://youtu.be/c2B_fgEGMlM) demonstrates the ladder stitch.
