@@ -30,6 +30,7 @@ All projects in this wiki require the following:
   * KEEP fleece pajamas, flannel shirts, and other material that is soft and reversible.
   * AVOID fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
 > Baba
+
 | **NOTE:** That said, give unconventional fabrics a try. They may surprise you. |
 | ----------- |
 
