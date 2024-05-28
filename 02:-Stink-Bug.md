@@ -38,8 +38,6 @@ These instructions are split into the following parts:
 4. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of limb pieces is six.
 ![A photo of the white fleece accent fabric. The Limb pattern piece has been flipped over so that the blank side faces upwards. Three additional limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(blank)%20accent%20fabric.jpg?raw=true)
 
-[ Picture ] 
-
 5. Repeat the previous step using the main fabric. Trace two extra Limb pieces.
 
 [ Picture? ]
