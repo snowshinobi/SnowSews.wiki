@@ -60,12 +60,12 @@ These instructions are split into the following parts:
 
 ## Sewing the Limbs
 1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antennae of your bug.
-
 [Note: if you messed up drawing your limb pieces, make sure the drawn-on side is facing outwards. Picture]
-
-[ Picture of all limb/antennae pieces paired up ]
+[Picture of all limb/antennae pieces paired up with labels]
+![A close-up photo of one of the pairs of limb pieces that shows the white fleece limb piece below the tan fleece limb piece](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired%2002.jpg?raw=true)
 
 2. Select one of the leg pairs. Use a pin to keep the two pieces of fabric together.
+[Picture]
 
 3. Thread the needle. If you are unsure how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack you are comfortable with.
 
