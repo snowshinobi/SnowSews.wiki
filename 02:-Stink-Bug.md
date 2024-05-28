@@ -70,12 +70,10 @@ These instructions are split into the following parts:
 
 3. Thread the needle. If you are unsure how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack you are comfortable with.
 
-4. Each pair of limb pieces has a rounded tip and a slanted end. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
+4. Each pair of limb pieces has a rounded tip and a slanted end. Hold the limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
+![A photo of a left hand holding the limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg?raw=true)
 
-| **TIP:** Hold the limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
-![A photo showing how to hold the limb pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg?raw=true) |
-| ----------- |
-
+5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
 | ----------- |
 
