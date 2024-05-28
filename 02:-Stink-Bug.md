@@ -26,43 +26,38 @@ These instructions are split into the following parts:
 * [Finishing the Creature](https://github.com/snowshinobi/SnowSews/wiki/02:-Stink-Bug#finishing-the-creature)
 
 ## Preparing the Fabric
-1. Place the Belly pattern onto the accent fabric as close to the edge of the fabric as possible. Use the marking tool to trace it.
+1. Place the Belly and Edge pattern pieces onto the accent fabric with the text facing upwards. Place the pattern pieces as close to the edge of the fabric as possible. Use the marking tool to trace them.
+![Belly and Edge pattern pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug_pattern_cut.jpg?raw=true)
+
+2. Flip the Edge pattern over so that the blank side faces upwards. Use the marking tool to trace it.
 
 [ Picture ]
 
-2. Place the Edge pattern onto the accent fabric with the text facing upwards and use the marking tool to trace it.
+3. Place the Limb pattern onto the accent fabric with the text facing upwards. Use the marking tool to trace it. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
 
 [ Picture ]
 
-3. Flip the Edge pattern over so that the blank side faces upwards. Use the marking tool to trace it.
-
-[ Picture ]
-
-4. Place the Limb pattern onto the accent fabric with the text facing upwards. Use the marking tool to trace it. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
-
-[ Picture ]
-
-5. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of limb pieces is six.
+4. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of limb pieces is six.
 
 [ Picture ] 
 
-6. Repeat Step 4 using the main fabric. Trace two extra Limb pieces.
+5. Repeat Step 4 using the main fabric. Trace two extra Limb pieces.
 
 [ Picture? ]
 
-7. Repeat Step 5 using the main fabric. Trace two extra Limb pieces. You should have ten limb pieces total.
+6. Repeat Step 5 using the main fabric. Trace two extra Limb pieces. You should have ten limb pieces total.
 
 [ Picture? ]
 
-8. Place the Back pattern onto the main fabric. Trace its outline using the marking tool.
+7. Place the Back pattern onto the main fabric. Trace its outline using the marking tool.
 
 [ Picture ]
 
-9. Place all pattern pieces into a flat plastic bag or envelope. If needed, fold the pieces to make them fit. Label the envelope with the name of the pattern and keep it with your sewing supplies.
+8. Place all pattern pieces into a flat plastic bag or envelope. If needed, fold the pieces to make them fit. Label the envelope with the name of the pattern and keep it with your sewing supplies.
 
 [ Picture ]
 
-10. Cut out all fabric pieces.
+9. Cut out all fabric pieces.
 
 [ Picture of all pattern pieces in an envelope + all pieces cut out and arranged together ]
 
@@ -75,10 +70,19 @@ These instructions are split into the following parts:
 
 2. Select one of the leg pairs. Use a pin to keep the two pieces of fabric together.
 
-3. Thread the needle. Beginning at the slanted opening, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
+3. Thread the needle. If you are unsure how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack you are comfortable with.
 
-[Tip: If you are unsure how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack you are comfortable with.]
-[Tip: When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing from the point where you left off.]
+4. Each pair of limb pieces has a rounded tip and a slanted end. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
+
+| **TIP:** Hold the limb piece in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. |
+| Image? |
+| ----------- |
+
+| **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
+| ----------- |
+
+| **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
+| ----------- |
 
 [Picture]
 
