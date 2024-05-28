@@ -1,5 +1,5 @@
 This page explains how to make a plush stink bug.
-![Two photos of a stink bug stuffed animal made of felt. It has a red body and green belly.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/shieldbug_plush_placeholder.png)
+![Two photos of a stink bug stuffed animal made of felt. It has a red body and green belly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/shieldbug_plush_placeholder.png?raw=true)
 ^add neater pics
 
 ## Before We Begin
@@ -13,7 +13,7 @@ This page explains how to make a plush stink bug.
   * x1 Edge piece
   * x1 Belly piece 
   * x1 Back piece
-![Stink bug pattern pieces cut out.](https://raw.githubusercontent.com/snowshinobi/SnowSews/main/Stinkbug_pattern_cut.jpg)
+![Stink bug pattern pieces cut out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20materials_LABELED.jpeg?raw=true)
 
 | **NOTE:** These pattern pieces were redrawn in a vector art program by [cosmological](https://github.com/cosmological). Thanks Cos! |
 | ----------- |
