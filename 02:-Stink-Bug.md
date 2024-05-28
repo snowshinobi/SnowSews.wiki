@@ -27,11 +27,10 @@ These instructions are split into the following parts:
 
 ## Preparing the Fabric
 1. Place the Belly and Edge pattern pieces onto the accent fabric with the text facing upwards. Place the pattern pieces as close to the edge of the fabric as possible. Use the marking tool to trace them.
-![Belly and Edge pattern pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug_pattern_cut.jpg?raw=true)
+![A photo of the white fleece accent fabric with the Belly and Edge pattern pieces placed on it.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Belly%20and%20Edge%20(text)%20accent%20fabric.jpg?raw=true)
 
 2. Flip the Edge pattern over so that the blank side faces upwards. Use the marking tool to trace it.
-
-[ Picture ]
+![A Photo of the white fleece accent fabric with the Ede pattern piece flipped over so that the blank side faces upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Edge%20(blank)%20accent%20fabric.jpg?raw=true)
 
 3. Place the Limb pattern onto the accent fabric with the text facing upwards. Use the marking tool to trace it. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
 
@@ -41,7 +40,7 @@ These instructions are split into the following parts:
 
 [ Picture ] 
 
-5. Repeat Step 4 using the main fabric. Trace two extra Limb pieces.
+5. Repeat the previous step using the main fabric. Trace two extra Limb pieces.
 
 [ Picture? ]
 
@@ -73,8 +72,8 @@ These instructions are split into the following parts:
 
 4. Each pair of limb pieces has a rounded tip and a slanted end. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
 
-| **TIP:** Hold the limb piece in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
-Image? |
+| **TIP:** Hold the limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
+![A photo showing how to hold the limb pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg?raw=true) |
 | ----------- |
 
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
