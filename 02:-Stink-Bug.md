@@ -13,7 +13,7 @@ This page explains how to make a plush stink bug.
   * x1 Edge piece
   * x1 Belly piece 
   * x1 Back piece
-![Stink bug pattern pieces cut out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20materials_LABELED.jpeg?raw=true)
+![Stink bug pattern pieces cut out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug_pattern_cut.jpg?raw=true)
 
 | **NOTE:** These pattern pieces were redrawn in a vector art program by [cosmological](https://github.com/cosmological). Thanks Cos! |
 | ----------- |
