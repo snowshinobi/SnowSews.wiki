@@ -68,6 +68,7 @@ These instructions are split into the following parts:
 ![A photo of a left hand holding the limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg?raw=true)
 
 5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
+
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
 | ----------- |
 ![A photo of the leg pair with the tan fleece side facing upwards. There is a row of purple stitches along the bottom half of the leg pair.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway.jpg?raw=true)
