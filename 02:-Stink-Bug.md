@@ -75,7 +75,7 @@ These instructions are split into the following parts:
 4. Each pair of limb pieces has a rounded tip and a slanted end. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
 
 | **TIP:** Hold the limb piece in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. |
-| Image? |
+Image? |
 | ----------- |
 
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
