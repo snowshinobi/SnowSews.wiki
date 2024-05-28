@@ -56,8 +56,7 @@ These instructions are split into the following parts:
 ![A photo of a square, flat plastic bag with pink Hello Kitty designs on it. The bag contains the stink bug pattern pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20bag.jpg?raw=true)
 
 9. Cut out all fabric pieces.
-
-[ Picture of all pattern pieces in an envelope + all pieces cut out and arranged together ]
+![A photo of all fabric pieces cut out and labeled: a Back piece in the main fabric, a Belly piece in the accent fabric, two Edge pieces in the accent fabric, six Limb pieces in the accent fabric, and ten Limb pieces in the main fabric.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20all%20pieces%20cut%20out_LABELED.jpg?raw=true)
 
 ## Sewing the Limbs
 1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antennae of your bug.
