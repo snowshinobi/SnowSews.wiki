@@ -70,21 +70,18 @@ These instructions are split into the following parts:
 4. Each pair of limb pieces has a rounded tip and a slanted end. Hold the limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
 ![A photo of a left hand holding the limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg?raw=true)
 
-5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
+5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Leave ~2mm of seam allowance. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
+![Desc baba](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway.jpg?raw=true) < Baba label image with seam allowance.
 
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
 | ----------- |
 ![A photo of the leg pair with the tan fleece side facing upwards. There is a row of purple stitches along the bottom half of the leg pair.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway.jpg?raw=true)
 
-3. Beginning at the slanted end of the Limb pieces, sew halfway along the edge using a backstitch. Leave ~2mm of seam allowance.
+3. Attach a safety pin to inside of one of the Limb pieces, close the rounded tip. Make sure the head of the safety pin faces towards the slanted end.
+![Desc baba](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20safety%20pinned.jpg?raw=true)
 
-Sew the limb pieces together using a backstitch. Leave hole at slanted cut. Leave ~0.25in of seam allowance. You should have six limbs and two antennae. Remove the pins and return them to their container.
-
-[ Picture ]
-
-4. Attach a safety pin to inside of one of the Limb pieces, close the rounded tip. Make sure the head of the safety pin faces towards the slanted end.
-
-5. Continue sewing along the edge of the Limb pieces. Stop sewing when you reach the slanted end again. Tie a knot and cut the excess thread.
+5. Continue sewing along the edge of the leg pair until you reach the other side of the slanted end. Tie a knot and cut the excess thread.
+![Desc baba](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20completely.jpg?raw=true)
 
 6. Push the safety pin towards the slanted end, bunching up the fabric. Hold the safety pin with one hand and pull the bunched-up fabric in the opposite direction with the other hand. Slowly pull the leg piece inside out.
 
