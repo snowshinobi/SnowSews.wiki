@@ -1,6 +1,6 @@
 This page explains how to make a plush stink bug.
 ![Two photos of a stink bug stuffed animal made of felt. It has a red body and green belly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/shieldbug_plush_placeholder.png?raw=true)
-^add neater pics
+^Baba add neater pics
 
 ## Before We Begin
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
@@ -27,16 +27,16 @@ These instructions are split into the following parts:
 
 ## Preparing the Fabric
 1. Place the Belly and Edge pattern pieces onto the accent fabric with the text facing upwards. Place the pattern pieces as close to the edge of the fabric as possible. Use the marking tool to trace them.
-![A photo of the white fleece accent fabric with the Belly and Edge pattern pieces placed on it.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Belly%20and%20Edge%20(text)%20accent%20fabric.jpg?raw=true)
+![A photo of the white fleece accent fabric with the Belly and Edge pattern pieces placed on it. The text on each pattern piece faces upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Belly%20and%20Edge%20(text)%20accent%20fabric.jpg?raw=true)
 
 2. Flip the Edge pattern over so that the blank side faces upwards. Use the marking tool to trace it.
-![A Photo of the white fleece accent fabric with the Ede pattern piece flipped over so that the blank side faces upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Edge%20(blank)%20accent%20fabric.jpg?raw=true)
+![A Photo of the white fleece accent fabric. The Edge pattern piece has been flipped over so that the blank side faces upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Edge%20(blank)%20accent%20fabric.jpg?raw=true)
 
 3. Place the Limb pattern onto the accent fabric with the text facing upwards. Use the marking tool to trace it. Repeat this step until you have three Limb pieces traced onto the accent fabric. 
-
-[ Picture ]
+![A photo of the white fleece accent fabric with the Limb pattern piece placed on it. Three limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(text)%20accent%20fabric.jpg?raw=true)
 
 4. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of limb pieces is six.
+![A photo of the white fleece accent fabric. The Limb pattern piece has been flipped over so that the blank side faces upwards. Three additional limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(blank)%20accent%20fabric.jpg?raw=true)
 
 [ Picture ] 
 
@@ -75,8 +75,7 @@ These instructions are split into the following parts:
 5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
 | ----------- |
-
-[Picture]
+![A photo of the leg pair with the tan fleece side facing upwards. There is a row of purple stitches along the bottom half of the leg pair.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway.jpg?raw=true)
 
 3. Beginning at the slanted end of the Limb pieces, sew halfway along the edge using a backstitch. Leave ~2mm of seam allowance.
 
