@@ -1,5 +1,4 @@
 This page explains how to make a plush stink bug.
-
 ![Two photos of a stink bug stuffed animal made of felt. It has a red body and green belly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/shieldbug_plush_placeholder.png?raw=true)
 ^add neater pics
 
@@ -8,14 +7,12 @@ This page explains how to make a plush stink bug.
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials). Choose two fabrics for this project:
   * A main fabric (for the body and antennae).
   * An accent fabric (for the belly and underside of the limbs).
-
 ![A photo showing all stink bug tools and materials: white fleece accent fabric, tan fleece main fabric, a green plastic bag filled with stuffing, a safety pin, a needle, a spool of purple thread, a cylindrical pink bottle filled with pins, a black permanent ink marker, and a blue pair of scissors.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20materials_LABELED.jpeg?raw=true)
 * Print and cut out the [stink bug pattern pieces](https://github.com/snowshinobi/SnowSews/tree/main/Patterns).
   * x1 Limb piece
   * x1 Edge piece
   * x1 Belly piece 
   * x1 Back piece
-
 ![A photo of the stink bug pattern pieces cut out. The pieces are white with black text.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug_pattern_cut.jpg?raw=true)
 
 | **NOTE:** These pattern pieces were redrawn in a vector art program by [cosmological](https://github.com/cosmological). Thanks Cos! |
@@ -57,7 +54,6 @@ These instructions are split into the following parts:
 [ Picture ]
 
 8. Place all pattern pieces into a flat plastic bag or envelope. If needed, fold the pieces to make them fit. Label the envelope with the name of the pattern and keep it with your sewing supplies.
-
 ![A photo of a square, flat plastic bag with pink Hello Kitty designs on it. The bag contains the stink bug pattern pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20bag.jpg?raw=true)
 
 9. Cut out all fabric pieces.
