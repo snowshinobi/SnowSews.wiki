@@ -65,7 +65,6 @@ These instructions are split into the following parts:
   ![A photo of a leg pair with the tan fleece main fabric piece on top. The tan fleece fabric piece has two black ink lines drawn across it.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20piece%20with%20marker.jpg?raw=true)
 
 2. Select one of the leg pairs. Use a pin to keep the two pieces of fabric together.
-[Picture]
 
 3. Thread the needle. If you are unsure how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack you are comfortable with.
 
@@ -73,7 +72,7 @@ These instructions are split into the following parts:
 ![A photo of a left hand holding the limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg?raw=true)
 
 5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Leave ~2mm of seam allowance. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
-![Desc baba](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway.jpg?raw=true) < Baba label image with seam allowance.
+![A photo of the leg pair. The bottom edge of the leg pair has been stitched with purple thread.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway_LABELED.jpg?raw=true)
 
 | **TIP:** When there is ~5cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
 | ----------- |
