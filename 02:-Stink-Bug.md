@@ -79,20 +79,21 @@ These instructions are split into the following parts:
 ![A photo of the leg pair with the tan fleece side facing upwards. There is a row of purple stitches along the bottom half of the leg pair.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway.jpg)
 
 3. Attach a safety pin to inside of one of the Limb pieces, close the rounded tip. Make sure the head of the safety pin faces towards the slanted end.
-![Desc baba](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20safety%20pinned.jpg)
+![A photo of the leg pair with the safety pin attached.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20safety%20pinned_LABELED.jpg)
 
-5. Continue sewing along the edge of the leg pair until you reach the other side of the slanted end. Tie a knot and cut the excess thread.
-![Desc baba](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20completely.jpg)
+5. Continue sewing along the edge of the leg pair until you reach the other side of the slanted end, completing the leg piece. Tie a knot and cut the excess thread.
+![A photo of the leg pair fully stitched. Only the slanted end remains open.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20completely.jpg)
 
-6. Push the safety pin towards the slanted end, bunching up the fabric. Hold the safety pin with one hand and pull the bunched-up fabric in the opposite direction with the other hand. Slowly pull the leg piece inside out.
-
-[ Picture ] 
+6. Push the safety pin towards the slanted end of the leg piece, bunching up the fabric. Hold the safety pin with one hand and pull the bunched-up fabric in the opposite direction with the other hand. Slowly pull the leg piece inside out.
+![A photo of the leg piece partially bunched.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2001.jpg)
+![A photo of the leg piece fully bunched. The head of the safety pin pokes out of the opening at the slanted end of the leg piece. The hand that is not holding the safety pin is pulling at the bunched-up layers of the leg piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2002.jpg)
+![A photo of the leg piece partially pulled inside out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2003.jpg)
 
 7. Remove the safety pin from the inside-out leg piece. Rub the leg piece between your fingers until it lays flat.
+![A photo of the leg piece fully pulled inside out. It is squished between a pair of fingers that rub the stitched sides of the leg piece flat.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20rub%20to%20lay%20flat.jpg)
 
-8. Repeat the steps in this section to sew the remaining leg pieces. 
-
-9. Repeat the steps in this section to sew the antennae pieces.
+8. Repeat the steps in this section to sew the remaining leg pieces and antennae pieces. 
+[ Picture ]
 
 ## Sewing the Body
 
