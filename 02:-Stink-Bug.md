@@ -85,9 +85,9 @@ These instructions are split into the following parts:
 ![A photo of the leg pair fully stitched. Only the slanted end remains open.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20completely.jpg)
 
 6. Push the safety pin towards the slanted end of the leg piece, bunching up the fabric. Hold the safety pin with one hand and pull the bunched-up fabric in the opposite direction with the other hand. Slowly pull the leg piece inside out.
-![A photo of the leg piece partially bunched.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2001.jpg)
-![A photo of the leg piece fully bunched. The head of the safety pin pokes out of the opening at the slanted end of the leg piece. The hand that is not holding the safety pin is pulling at the bunched-up layers of the leg piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2002.jpg)
-![A photo of the leg piece partially pulled inside out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2003.jpg)
+![A photo of the leg piece partially bunched.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2001_CROPPED.jpg)
+![A photo of the leg piece fully bunched. The head of the safety pin pokes out of the opening at the slanted end of the leg piece. The hand that is not holding the safety pin is pulling at the bunched-up layers of the leg piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2002_LABELED.jpg)
+![A photo of the leg piece partially pulled inside out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2003_LABELED.jpg?)
 
 7. Remove the safety pin from the inside-out leg piece. Rub the leg piece between your fingers until it lays flat.
 ![A photo of the leg piece fully pulled inside out. It is squished between a pair of fingers that rub the stitched sides of the leg piece flat.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20rub%20to%20lay%20flat.jpg)
