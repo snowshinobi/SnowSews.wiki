@@ -96,14 +96,12 @@ These instructions are split into the following parts:
 
 ## Sewing the Body
 
-[CLEAN UP FROM HERE}
-
 1. Pin the shortest straight sides of the Edge pieces together. Sew them, leaving a ~2mm seam allowance.
-![Desc](link)
-![Desc](link)
+![A photo of the two Edge pieces laid on top of one another so that all of their edges match. The two shortest straight edges have been pinned.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20pinned_CROPPEDjpg.jpg)
+![A photo of the two Edge pieces. The two shortest straight edges have been sewn.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20sewn_LABELEDjpg.jpg)
 
 2. Open the connected Edge pieces and lay them flat with the seam allowance facing upwards. Line up the Belly piece with the hole at the center of the connected Edge pieces.
-![Desc](link)
+![A photo of the connected Edge pieces and Belly piece positioned correctly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20Belly%20piece%20positioning_LABELED.jpg)
 
 3. Pin the Belly piece to the Edge pieces. Identify the corners of the Belly piece and the Edge pieces to help you pin the pieces together accurately.
 ![Desc](link)
@@ -114,6 +112,8 @@ These instructions are split into the following parts:
 ![Desc](link)
 
 5. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. baba LIMB INSERTION 
+
+[CLEAN UP FROM HERE}
 
 15. Pin the inside edge of the connected Edge pieces to the edge of the Belly piece. Insert the limb pieces so that the open-hole ends stick out. Describe how to angle them.
 
