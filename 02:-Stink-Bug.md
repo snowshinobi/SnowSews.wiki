@@ -57,7 +57,7 @@ These instructions are split into the following parts:
 
 ## Sewing the Limbs
 1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of your bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antennae of your bug.
-![A photo of the antennae pairs (x2) and the leg pairs (x6).](https://github.com/snowshinobi/SnowSews/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired_LABELED.jpg)
+![A photo of the antennae pairs (x2) and the leg pairs (x6).](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired_LABELED.jpg)
 ![A close-up photo of one of the pairs of limb pieces that shows the white fleece limb piece below the tan fleece limb piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired%2002.jpg)
 
   | **NOTE:** if you messed up drawing your limb pieces, make sure the drawn-on side is facing outwards. Baba rephrase |
@@ -93,7 +93,7 @@ These instructions are split into the following parts:
 ![A photo of the leg piece fully pulled inside out. It is squished between a pair of fingers that rub the stitched sides of the leg piece flat.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20rub%20to%20lay%20flat.jpg)
 
 8. Repeat the steps in this section to sew the remaining leg pieces and antennae pieces. 
-![A photo of the leg pieces and antennae pieces sewn and turned inside out.](https://github.com/snowshinobi/SnowSews/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limbs%20and%20Antennae%20sewn%20and%20turned_LABELED.jpg)
+![A photo of the leg pieces and antennae pieces sewn and turned inside out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limbs%20and%20Antennae%20sewn%20and%20turned_LABELED.jpg)
 
 ## Sewing the Body
 
