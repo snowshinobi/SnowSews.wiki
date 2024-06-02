@@ -93,7 +93,7 @@ These instructions are split into the following parts:
 ![A photo of the leg piece fully pulled inside out. It is squished between a pair of fingers that rub the stitched sides of the leg piece flat.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20rub%20to%20lay%20flat.jpg)
 
 8. Repeat the steps in this section to sew the remaining leg pieces and antennae pieces. 
-[ Picture ]
+![A photo of the leg pieces and antennae pieces sewn and turned inside out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limbs%20and%20Antennae%20sewn%20and%20turned_LABELED.jpg)
 
 ## Sewing the Body
 
