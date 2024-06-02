@@ -96,8 +96,8 @@ These instructions are split into the following parts:
 
 ## Sewing the Body
 
-1. Pin the two shortest straight sides of the Edge pieces together.
-![A photo of the two Edge pieces laid on top of one another so that all of their edges match. The two shortest straight edges have been pinned.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20pinned_CROPPEDjpg.jpg)
+1. Lay the Edge pieces on top of each other so that all of their edges match. Pin the two shortest straight sides of the Edge pieces together.
+![A photo of the two Edge pieces with the two shortest straight sides pinned.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20pinned_CROPPEDjpg.jpg)
 
 2. Sew the pinned sides of the Edge pieces together, leaving ~2mm of seam allowance. Remove the pins.
 ![A photo of the two Edge pieces. The two shortest straight edges have been sewn.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20sewn_LABELEDjpg.jpg)
