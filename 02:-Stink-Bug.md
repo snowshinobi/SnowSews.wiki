@@ -99,15 +99,28 @@ These instructions are split into the following parts:
 
 [CLEAN UP FROM HERE}
 
-1. Sew the ends of the Side pieces together using a backstitch. 
+1. Pin the shortest straight sides of the Edge pieces together. Sew them, leaving a ~2mm seam allowance.
+![Desc](link)
+![Desc](link)
 
-[ Picture ]
+2. Open the connected Edge pieces and lay them flat with the seam allowance facing upwards. Line up the Belly piece with the hole at the center of the connected Edge pieces.
+![Desc](link)
 
-15. Pin the inside edge of the connected Side pieces to the edge of the Belly piece. Insert the limb pieces so that the open-hole ends stick out. Describe how to angle them.
+3. Pin the Belly piece to the Edge pieces. Identify the corners of the Belly piece and the Edge pieces to help you pin the pieces together accurately.
+![Desc](link)
+![Desc](link)
+
+4. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished stink bug will look like. The following images show how the leg pieces will connect to the underside of the finished stink bug.
+![Desc](link)
+![Desc](link)
+
+5. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. baba LIMB INSERTION 
+
+15. Pin the inside edge of the connected Edge pieces to the edge of the Belly piece. Insert the limb pieces so that the open-hole ends stick out. Describe how to angle them.
 
 [ PICTURES VERY IMPORTANT FOR THIS STEP ]
 
-16. Sew the Side pieces, limbs, and Belly piece together using a backstitch. Remove the pins and return them to their container.
+16. Sew the Edge pieces, limbs, and Belly piece together using a backstitch. Remove the pins and return them to their container.
 
 [ Picture ]
 
