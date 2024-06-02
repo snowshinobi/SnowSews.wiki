@@ -96,22 +96,24 @@ These instructions are split into the following parts:
 
 ## Sewing the Body
 
-1. Pin the shortest straight sides of the Edge pieces together. Sew them, leaving a ~2mm seam allowance.
+1. Pin the two shortest straight sides of the Edge pieces together.
 ![A photo of the two Edge pieces laid on top of one another so that all of their edges match. The two shortest straight edges have been pinned.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20pinned_CROPPEDjpg.jpg)
+
+2. Sew the pinned sides of the Edge pieces together, leaving ~2mm of seam allowance. Remove the pins.
 ![A photo of the two Edge pieces. The two shortest straight edges have been sewn.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Edge%20pieces%20sewn_LABELEDjpg.jpg)
 
-2. Open the connected Edge pieces and lay them flat with the seam allowance facing upwards. Line up the Belly piece with the hole at the center of the connected Edge pieces.
+3. Open the connected Edge pieces and lay them flat with the seam allowance facing upwards. Line up the Belly piece with the hole at the center of the connected Edge pieces.
 ![A photo of the connected Edge pieces and Belly piece positioned correctly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20Belly%20piece%20positioning_LABELED.jpg)
 
-3. Pin the Belly piece to the Edge pieces. Identify the corners of the Belly piece and the Edge pieces to help you pin the pieces together accurately.
+4. Pin the Belly piece to the Edge pieces. Identify the corners of the Belly piece and the Edge pieces to help you pin the pieces together accurately.
 ![Desc](link)
 ![Desc](link)
 
-4. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished stink bug will look like. The following images show how the leg pieces will connect to the underside of the finished stink bug.
+5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished stink bug will look like. The following images show how the leg pieces will connect to the underside of the finished stink bug.
 ![Desc](link)
 ![Desc](link)
 
-5. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. baba LIMB INSERTION 
+6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. baba LIMB INSERTION 
 
 [CLEAN UP FROM HERE}
 
