@@ -7,8 +7,8 @@ This page explains how to make a plush stink bug.
 ## Before We Begin
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials). Choose two fabrics for this project:
-  * A main fabric (for the body and antennae).
-  * An accent fabric (for the belly and underside of the limbs).
+  * A main fabric (for the body and antennae). Fleece is recommended.
+  * An accent fabric (for the belly and underside of the limbs). Fleece is recommended.
 ![A photo showing all stink bug tools and materials: white fleece accent fabric, tan fleece main fabric, a green plastic bag filled with stuffing, a safety pin, a needle, a spool of purple thread, a cylindrical pink bottle filled with pins, a black permanent ink marker, and a blue pair of scissors.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20materials_LABELED.jpeg)
 * Print and cut out the [stink bug pattern pieces](https://github.com/snowshinobi/SnowSews/tree/main/Patterns).
   * x1 Limb piece
@@ -60,7 +60,7 @@ These instructions are split into the following parts:
 ![A photo of the antennae pairs (x2) and the leg pairs (x6).](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired_LABELED.jpg)
 ![A close-up photo of one of the pairs of limb pieces that shows the white fleece limb piece below the tan fleece limb piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired%2002.jpg)
 
-  | **NOTE:** if you messed up drawing your limb pieces, make sure the drawn-on side is facing outwards. Baba rephrase |
+  | **NOTE:** Each Limb piece has a clean side and a marked side with the traced outline. Arrange the pairs so that the clean sides touch each other and the marked sides face outwards. The marked sides will be hidden inside of the limb piece, so any marker mistakes will not be visible on the finished project. |
   | ----------- |
   ![A photo of a leg pair with the tan fleece main fabric piece on top. The tan fleece fabric piece has two black ink lines drawn across it.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20piece%20with%20marker.jpg)
 
@@ -105,11 +105,15 @@ These instructions are split into the following parts:
 3. Open the connected Edge pieces and lay them flat with the seam allowance facing upwards. Line up the Belly piece with the hole at the center of the connected Edge pieces.
 ![A photo of the connected Edge pieces and Belly piece positioned correctly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20Belly%20piece%20positioning_LABELED.jpg)
 
-4. Pin the Belly piece to the Edge pieces. Identify the corners of the Belly piece and the Edge pieces to help you pin the pieces together accurately.
+4. Align the corners of the Belly piece with the corners of the Edge pieces. Pin all sides of the Belly piece to the connected Edge pieces.
 ![Desc](link)
 ![Desc](link)
 
-5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished stink bug will look like. The following images show how the leg pieces will connect to the underside of the finished stink bug.
+  | **NOTE:** Use as many pins as needed. Eight pins are recommended. Arrange the eight pins as shown in the following image: |
+  | ----------- |
+  ![A photo of the connected Edge pieces and Belly piece pinned together using eight pins evenly distributed around the belly piece.](link)
+
+5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished project will look like. The following images show how the leg pieces will connect to the underside of the finished project.
 ![Desc](link)
 ![Desc](link)
 
