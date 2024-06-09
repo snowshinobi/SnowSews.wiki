@@ -106,8 +106,9 @@ These instructions are split into the following parts:
 ![A photo of the connected Edge pieces and Belly piece positioned correctly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20Belly%20piece%20positioning_LABELED.jpg)
 
 4. Align the corners of the Belly piece with the corners of the Edge pieces. Pin all sides of the Belly piece to the connected Edge pieces.
-![Desc](link)
-![Desc](link)
+![A photo of one side of the Belly piece pinned to the corresponding side of the connected Edge pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2001_LABELED.jpg)
+![A photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The eight pins are marked.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2002_LABELED.jpg)
+![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The project has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
 
   | **NOTE:** Use as many pins as needed. Eight pins are recommended. Arrange the eight pins as shown in the following image: |
   | ----------- |
