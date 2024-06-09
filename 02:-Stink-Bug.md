@@ -60,7 +60,7 @@ These instructions are split into the following parts:
 ![A photo of the antennae pairs (x2) and the leg pairs (x6).](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired_LABELED.jpg)
 ![A close-up photo of one of the pairs of limb pieces that shows the white fleece limb piece below the tan fleece limb piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired%2002.jpg)
 
-  | **NOTE:** Each Limb piece has a clean side and a marked side with the traced outline. Arrange the pairs so that the clean sides touch each other and the marked sides face outwards. The marked sides will be hidden inside of the limb piece, so any marker mistakes will not be visible on the finished project. |
+  | **NOTE:** Each Limb piece has a clean side and a marked side with the traced outline. Arrange the pairs so that the clean sides touch each other and the marked sides face outwards. The marked sides will be hidden inside of the limb piece, so any marker mistakes will not be visible on the finished bug. |
   | ----------- |
   ![A photo of a leg pair with the tan fleece main fabric piece on top. The tan fleece fabric piece has two black ink lines drawn across it.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20piece%20with%20marker.jpg)
 
@@ -111,9 +111,9 @@ These instructions are split into the following parts:
   | **NOTE:** Use as many pins as needed. Eight pins are recommended. Arrange the eight pins as shown in the following image: |
   | ----------- |
   ![A photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces, using eight pins evenly distributed around the circumference of the Belly piece. The eight pins are marked.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2002_LABELED.jpg)
-  ![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The project has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
+  ![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The fabric has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
 
-5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished project will look like. The following images show how the leg pieces will connect to the underside of the finished project.
+5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished bug will look like. The following images show how the leg pieces will connect to the underside of the finished bug.
 ![Desc](link)
 ![Desc](link)
 
