@@ -107,12 +107,11 @@ These instructions are split into the following parts:
 
 4. Align the corners of the Belly piece with the corners of the Edge pieces. Pin all sides of the Belly piece to the connected Edge pieces.
 ![A photo of one side of the Belly piece pinned to the corresponding side of the connected Edge pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2001_LABELED.jpg)
-![A photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The eight pins are marked.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2002_LABELED.jpg)
-![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The project has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
 
   | **NOTE:** Use as many pins as needed. Eight pins are recommended. Arrange the eight pins as shown in the following image: |
   | ----------- |
-  ![A photo of the connected Edge pieces and Belly piece pinned together using eight pins evenly distributed around the belly piece.](link)
+  ![A photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces, using eight pins evenly distributed around the circumference of the Belly piece. The eight pins are marked.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2002_LABELED.jpg)
+  ![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The project has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
 
 5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished project will look like. The following images show how the leg pieces will connect to the underside of the finished project.
 ![Desc](link)
