@@ -1,6 +1,6 @@
 Stuffed animals? Difficult to make? Say it ain't so! 
 
-These **handsewing-friendly** patterns focus on **simple, cuddly shapes** that are ideal for a beginner and easily built upon by a pro.
+These handsewing-friendly patterns focus on simple, cuddly shapes that are ideal for a beginner and easily customized by a pro.
 
 [picture of a creature mid-creation?]
 
