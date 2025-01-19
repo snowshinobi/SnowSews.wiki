@@ -10,7 +10,7 @@ Here are the terms and techniques to know before picking out a project:
   * **Net** or **flat** patterns include the seam allowance. This means the user traces the pieces exactly and cuts them out on those lines. The finished project will be slightly smaller than the pattern.
   * Other patterns **do not include the seam allowance.** This means the user traces the pieces exactly and cuts them out with a margin of fabric added around the edges.
 
-| **NOTE:** All patterns in this wiki are designed ti be net patterns. |
+| **NOTE:** All patterns in this wiki are designed to be net patterns. |
 | ----------- |
 
 * **BACKSTITCH:** A stitch that overlaps onto itself to create a sturdy seam. The "scoop" method demonstrated in this [video](https://youtu.be/rZ_wVC84UmM) is the quickest method to create a backstitched seam.
