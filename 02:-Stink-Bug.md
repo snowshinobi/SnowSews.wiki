@@ -6,9 +6,10 @@ This page explains how to make a plush stink bug.
 
 ## Before We Begin
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
-* Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials). Choose two fabrics for this project:
-  * A main fabric (for the body and antennae). Fleece is recommended.
-  * An accent fabric (for the belly and underside of the limbs). Fleece is recommended.
+* Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
+  * Choose two fabrics for this project:
+    * A main fabric (for the body and antennae). Fleece is recommended.
+    * An accent fabric (for the belly and underside of the limbs). Fleece is recommended.
 ![A photo showing all stink bug tools and materials: white fleece accent fabric, tan fleece main fabric, a green plastic bag filled with stuffing, a safety pin, a needle, a spool of purple thread, a cylindrical pink bottle filled with pins, a black permanent ink marker, and a blue pair of scissors.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20materials_LABELED.jpeg)
 * Print and cut out the [stink bug pattern pieces](https://github.com/snowshinobi/SnowSews/tree/main/Patterns).
   * x1 Limb piece
