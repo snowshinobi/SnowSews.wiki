@@ -27,14 +27,15 @@ All projects in this wiki require the following:
 * ~2 yards of felt or other soft fabric
 * Stuffing
 
-## Crafter's Tips
+## Beginner Crafter Tips
 * **REDUCE/REUSE/RECYCLE:** Keep a bag of old clothing to reuse for stuffed animals.
-  * KEEP fleece pajamas, flannel shirts, and other material that is soft and reversible.
-  * AVOID fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters), or fabrics that are not meant to be reversible (there is a vibrant side and a dull side).
+  * KEEP fleece pajamas, flannel shirts, and other cozy fabrics.
+  * AVOID fabrics that are thin or slippery (like silk), very thick (like suede or coarse denim), unravel easily (like knit sweaters).
+  * NOTICE if a fabric is reversible (looks and feels the same on both sides) or not (there is a vibrant side and a dull side). Reversible fabrics are easier to work with because you do not have to keep track of which side will face outwards on the final project.
 
-| **NOTE:** That said, give unconventional fabrics a try. They may surprise you. |
+| **NOTE:** That said, give unconventional fabrics a try! They may surprise you. |
 | ----------- |
 
-* **SAVE ON FABRIC:** Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Stores like Jo-Ann sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add new colors and textures to your fabric stash.
+* **SAVE ON FABRIC:** Ask your local craft store if they have a "remnants" or "leftovers" area in their fabric section. Some stores sell bundles of 1-3 yards of fabric at a discount. This is an inexpensive way to add new colors and textures to your fabric stash.
 
 * **FABRIC EFFICIENCY:** Cut out each pattern piece and arrange them as close together as possible on your fabric. Reducing gaps between pieces leaves more fabric for the next creature.
