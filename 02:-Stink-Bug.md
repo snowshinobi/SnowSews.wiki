@@ -118,9 +118,16 @@ These instructions are split into the following parts:
 5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished bug will look like. The following image shows the Limb pieces placed along the seams they will be sewn into on the finished bug.
 ![Desc](link)
 
-6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. Place all Limb pieces Locate the three Limb pieces that connect to the left side of the stink bug.
+6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
 
-7. Remove Pin 1 and create an opening between the Edge piece and the Belly piece. 
+7. Place all Limb pieces so that the accent color faces upwards. Locate the three Limb pieces that slant upwards and to the left. These are the Left Limbs. The following image shows the Left Limbs placed along the seam allowances they will be sewn into.
+![Desc](link)
+
+8. Remove Pin 1 (shown in Step 4) and create an opening between the Edge piece and the Belly piece. Insert one of the Left Limbs into the opening. Make sure the white side of the Limb touches the Belly piece.
+![Desc](link)
+
+9. Line up the slanted edge of the Left Limb with the seam allowance of the Edge and Belly pieces.
+![Desc](link)
 
 [CLEAN UP FROM HERE}
 
