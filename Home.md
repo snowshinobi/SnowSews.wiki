@@ -1,4 +1,4 @@
-## Stuffed animals? Tough to make? Say it ain't so! 
+Stuffed animals? Tough to make? Say it ain't so! 
 
 These handsewing-friendly patterns focus on simple shapes that are ideal for a beginner and easily customized by a pro.
 
