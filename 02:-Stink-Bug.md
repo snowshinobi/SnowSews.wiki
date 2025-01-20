@@ -117,7 +117,9 @@ These instructions are split into the following parts:
 
 5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished bug will look like. The following image shows all 6 Limb pieces placed along the seams they will be sewn into on the finished bug. There are 3 Left Limbs and 3 Right Limbs.
 ![A photo of the connected Edge and Belly pieces with Limb pieces placed on top. The three Left Limbs and three Right Limbs are labeled.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20layout%20flipped_LABELED.jpg)
-^label left and right limb pieces
+
+| **NOTE:** The Limbs are labeled Left and Right from the point of view of the stink bug. Imagine you are the stink bug. The three limbs on **your** left would appear to be on the **right** from the perspective of an onlooker. |
+| ----------- |
 
 6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
 
