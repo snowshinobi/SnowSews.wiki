@@ -73,7 +73,7 @@ These instructions are split into the following parts:
 4. Each pair of Limb pieces has a rounded tip and a slanted end. Hold the Limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
 ![A photo of a left hand holding the Limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg)
 
-5. Beginning at the slanted end, use a backstitch to sew along the edge of the Leg pair. Leave ~2 mm of seam allowance. Try to make each stitch ~5 mm long; pull the stitches tight enough to hold the pieces of fabric together, but not so tight that the fabric puckers. Stop at the halfway point.
+5. Beginning at the slanted end, use a backstitch to sew along the edge of the Leg pair. Leave ~2 mm of seam allowance. Try to make each stitch ~3 mm long; pull the stitches tight enough to hold the pieces of fabric together, but not so tight that the fabric puckers. Stop at the halfway point.
 ![A photo of the Leg pair. The bottom edge of the Leg pair has been stitched with purple thread.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway_LABELED.jpg)
 
 | **NOTE:** When there is ~5 cm of thread remaining, tuck the needle into the previous stitch. Tie a knot and cut off the excess. Thread the needle with a new length of thread and continue sewing. |
@@ -82,7 +82,7 @@ These instructions are split into the following parts:
 3. Attach a safety pin to inside of one of the Limb pieces, close the rounded tip. Make sure the head of the safety pin faces towards the slanted end.
 ![A photo of the Leg pair with the safety pin attached.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20safety%20pinned_LABELED.jpg)
 
-5. Continue sewing along the edge of the Leg pair until the other side of the slanted end, completing the Leg piece. Tie a knot and cut the excess thread.
+5. Continue sewing along the edge of the Leg pair until the other side of the slanted end, completing the Leg piece. Tie a knot and cut the excess thread. Remove the pin and return it to its container.
 ![A photo of the Leg pair fully stitched. Only the slanted end remains open.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20completely.jpg)
 
 6. Push the safety pin towards the slanted end of the Leg piece, bunching up the fabric. Hold the safety pin with one hand and pull the bunched-up fabric in the opposite direction with the other hand. Slowly pull the Leg piece inside out.
@@ -90,7 +90,7 @@ These instructions are split into the following parts:
 ![A photo of the Leg piece fully bunched. The head of the safety pin pokes out of the opening at the slanted end of the Leg piece. The hand that is not holding the safety pin is pulling at the bunched-up layers of the Leg piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2002_LABELED.jpg)
 ![A photo of the Leg piece partially pulled inside out.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20turning%2003_LABELED.jpg?)
 
-7. Remove the safety pin from the inside-out Leg piece. Rub the Leg piece between two fingers until it lays flat.
+7. Remove the safety pin from the inside-out Leg piece and return it to your sewing kit. Rub the Leg piece between two fingers until it lays flat.
 ![A photo of the Leg piece fully pulled inside out. It is squished between a pair of fingers that rub the stitched sides of the Leg piece flat.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20rub%20to%20lay%20flat.jpg)
 
 8. Repeat the steps in this section to sew the remaining Leg pieces and Antennae pieces. Check that you have 2 Antennae and 6 Limbs.
@@ -145,21 +145,20 @@ These instructions are split into the following parts:
 13. Flip the connected Edge and Belly pieces over so that the seams face upwards. Check that all 6 Limbs have been inserted correctly, as shown in the following image. 
 ![A photo showing all 6 limbs inserted into the connected Edge and Belly pieces. The seams face upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limbs%20pinned%20all%20flipped_CROPPED.jpg)
 
-14. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards. Sew along the outer edge of the Belly piece ... 
+14. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards. 
 
-15. baba ... 
-
-[CLEAN UP FROM HERE}
-
-16. Sew the Edge pieces, Limbs, and Belly piece together using a backstitch. Remove the pins and return them to their container.
+15. Sew along the edge of the Belly piece using a backstitch. Leave ~2 mm of seam allowance. Remove the pins as you go and return them to their container.
 ![Desc](link)
 
-17. Pin the Back piece to the Belly piece with the limbs facing inwards. Insert the 2 Antennae pieces so that the open-hole ends stick out. Describe how to angle them.
+{{{CLEAN UP FROM HERE}}}
+
+16. Pin the Back piece to the Edge pieces with the limbs facing inwards.
 ![Desc](link) 
 
-[ PICTURES VERY IMPORTANT FOR THIS STEP ]
+17. Insert the 2 Antennae pieces. Describe how to angle them.
+![Desc](link)
 
-18. Sew the Back piece and Belly piece together using a backstitch. Leave a gap ~2in long. Describe where to leave that gap (near the butt of the bug, idk).
+18. Sew the Back piece and Edge pieces together using a backstitch. Leave a gap ~2in long. Describe where to leave that gap (near the butt of the bug, idk).
 ![Desc](link)
 
 [ PICTURES VERY IMPORTANT ]
