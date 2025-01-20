@@ -140,36 +140,43 @@ These instructions are split into the following parts:
 11. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
 
 12. Repeat Steps x-x to insert the remaining two Left Limbs and the three Right Limbs. The Right Limbs slant upwards and to the right.
+![A photo showing all 6 limbs inserted into the connected Edge and Belly pieces. The seam allowances face upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limbs%20pinned%20all.jpg)
 
 13. Flip the connected Edge and Belly pieces over so that the seams face upwards. Check that all 6 Limbs have been inserted correctly, as shown in the following image. 
+![A photo showing all 6 limbs inserted into the connected Edge and Belly pieces. The seams face upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limbs%20pinned%20all%20flipped_CROPPED.jpg)
 [NOTE about tweaking limb angles as you see fit!]
 
 [CLEAN UP FROM HERE}
 
 15. Pin the inside edge of the connected Edge pieces to the edge of the Belly piece. Insert the Limb pieces so that the open-hole ends stick out. Describe how to angle them.
+![Desc](link)
 
 [ PICTURES VERY IMPORTANT FOR THIS STEP ]
 
 16. Sew the Edge pieces, Limbs, and Belly piece together using a backstitch. Remove the pins and return them to their container.
+![Desc](link)
 
-[ Picture ]
-
-17. Pin the Back piece to the Belly piece with the legs facing inwards. Insert the two antennae pieces so that the open-hole ends stick out. Describe how to angle them. 
+17. Pin the Back piece to the Belly piece with the legs facing inwards. Insert the two antennae pieces so that the open-hole ends stick out. Describe how to angle them.
+![Desc](link) 
 
 [ PICTURES VERY IMPORTANT FOR THIS STEP ]
 
 18. Sew the Back piece and Belly piece together using a backstitch. Leave a gap ~2in long. Describe where to leave that gap (near the butt of the bug, idk).
+![Desc](link)
 
 [ PICTURES VERY IMPORTANT ]
 
 19. Slowly flip the bug inside out. Poke the Limbs through the 2in gap and gently pull on them. 
+![Desc](link)
 
 [ PICTURES VERY IMPORTANT, show at least 3 stages of inside-outing ]
 
 ## Finishing the Creature
 20. Fill the bug with stuffing. Plushness is as desired. 
+![Desc](link)
 
 21. Add buttons for eyes, if desired.
+![Desc](link)
 
 [ Pictures ] 
 
