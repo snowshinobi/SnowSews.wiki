@@ -110,7 +110,7 @@ These instructions are split into the following parts:
 4. Align the corners of the Belly piece with the corners of the Edge pieces. Pin all sides of the Belly piece to the connected Edge pieces.
 ![A photo of one side of the Belly piece pinned to the corresponding side of the connected Edge pieces.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2001_LABELED.jpg)
 
-  | **NOTE:** Use as many pins as needed. Eight pins are recommended. Arrange the eight pins as shown in the following image: |
+  | **NOTE:** Using eight pins are recommended. Arrange the eight pins as shown in the following images: |
   | ----------- |
   ![A photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces, using eight pins evenly distributed around the circumference of the Belly piece. The eight pins are marked.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2002_LABELED.jpg)
   ![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The fabric has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
@@ -118,7 +118,7 @@ These instructions are split into the following parts:
 5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished bug will look like. The following image shows all 6 Limb pieces placed along the seams they will be sewn into on the finished bug. There are 3 Left Limbs and 3 Right Limbs.
 ![A photo of the connected Edge and Belly pieces with Limb pieces placed on top. The three Left Limbs and three Right Limbs are labeled.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20layout%20flipped_LABELED.jpg)
 
-| **NOTE:** The Limbs are labeled Left and Right from the point of view of the stink bug. Imagine you are the stink bug. The three limbs on **your** left would appear to be on the **right** from the perspective of an onlooker. |
+| **NOTE:** The Limbs are labeled Left and Right from the point of view of the stink bug. Imagine you are the stink bug. The three limbs on your LEFT would appear to be on the RIGHT from the perspective of an onlooker. |
 | ----------- |
 
 6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
