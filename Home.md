@@ -2,7 +2,7 @@ Stuffed animals? Tough to make? Say it ain't so!
 
 These handsewing-friendly patterns focus on simple shapes that are ideal for a beginner and easily customized by a pro.
 
-![A photo of a partially-sewn stink bug stuffed animal.](https://github.com/snowshinobi/SnowSews/raw/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limbs%20pinned%20all.jpg)
+![A photo of a partially-sewn stink bug stuffed animal.](https://github.com/snowshinobi/SnowSews/raw/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limbs%20pinned%20all%20flipped_CROPPED.jpg)
 
 ## Terms and Techniques
 Here are the terms and techniques to know before picking out a project:
