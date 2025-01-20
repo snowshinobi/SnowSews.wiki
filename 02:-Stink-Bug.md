@@ -126,8 +126,19 @@ These instructions are split into the following parts:
 8. Remove Pin 1 (shown in Step 4) and create an opening between the Edge piece and the Belly piece. Insert one of the Left Limbs into the opening. Make sure the white side of the Limb touches the Belly piece.
 ![Desc](link)
 
-9. Line up the slanted edge of the Left Limb with the seam allowance of the Edge and Belly pieces.
+9. Line up the slanted edge of the Left Limb with the seam allowance of the Edge and Belly pieces. Replace Pin 1 to secure the Limb piece between the Edge piece and Belly piece.
 ![Desc](link)
+![Desc](link)
+
+10. Flip the connected Edge and Belly pieces over so that the seams face upwards. Check that the Left Limb has been inserted correctly, as shown in the following image.
+![Desc](link)
+
+11. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
+
+12. Repeat Steps x-x to insert the remaining two Left Limbs and the three Right Limbs. The Right Limbs slant upwards and to the right.
+
+13. Flip the connected Edge and Belly pieces over so that the seams face upwards. Check that all 6 Limbs have been inserted correctly, as shown in the following image. 
+[NOTE about tweaking limb angles as you see fit!]
 
 [CLEAN UP FROM HERE}
 
