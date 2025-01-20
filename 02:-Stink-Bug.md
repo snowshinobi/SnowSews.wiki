@@ -2,14 +2,14 @@ This page explains how to make a plush stink bug.
 ![A photo of a tuxedo cat resting its head on a tan stink bug stuffed animal.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug_HEADER.jpg)
 ^Baba add neater pics
 ^Baba add bolded text throughout steps
-^Baba crop images (such as limb piece images)
+^Baba crop images (such as Limb piece images)
 
 ## Before We Begin
 * Review the terms and techniques listed [here](https://github.com/snowshinobi/SnowSews/wiki#terms-and-techniques). 
 * Gather all tools and materials listed [here](https://github.com/snowshinobi/SnowSews/wiki#required-tools-and-materials).
   * Choose two fabrics for this project:
-    * A main fabric (for the body and antennae). Fleece is recommended.
-    * An accent fabric (for the belly and underside of the limbs). Fleece is recommended.
+    * A main fabric (for the Body and Antennae). Fleece is recommended.
+    * An accent fabric (for the Belly and underside of the Limbs). Fleece is recommended.
 ![A photo showing all stink bug tools and materials: white fleece accent fabric, tan fleece main fabric, a green plastic bag filled with stuffing, a safety pin, a needle, a spool of purple thread, a cylindrical pink bottle filled with pins, a black permanent ink marker, and a blue pair of scissors.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20materials_LABELED.jpeg)
   * Choose thread that matches the color of the main or accent fabric to hide the stitches in the final project. Alternatively, choose thread in a contrasting color to see your work more easily.
 * Print and cut out the [stink bug pattern pieces](https://github.com/snowshinobi/SnowSews/tree/main/Patterns).
@@ -37,16 +37,16 @@ These instructions are split into the following parts:
 ![A Photo of the white fleece accent fabric. The Edge pattern piece has been flipped over so that the blank side faces upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Edge%20(blank)%20accent%20fabric.jpg)
 
 3. Place the Limb pattern onto the accent fabric with the text facing upwards. Use the marking tool to trace it. Repeat this step until there are three Limb pieces traced onto the accent fabric. 
-![A photo of the white fleece accent fabric with the Limb pattern piece placed on it. The text on the Limb pattern piece faces upwards. Three limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(text)%20accent%20fabric.jpg)
+![A photo of the white fleece accent fabric with the Limb pattern piece placed on it. The text on the Limb pattern piece faces upwards. Three Limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(text)%20accent%20fabric.jpg)
 
-4. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of accent fabric limb pieces is six.
-![A photo of the white fleece accent fabric. The Limb pattern piece has been flipped over so that the blank side faces upwards. Three additional limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(blank)%20accent%20fabric.jpg)
+4. Flip the Limb pattern over so that the blank side faces upwards. Use the marking tool to trace it. Repeat this step until the total number of accent fabric Limb pieces is six.
+![A photo of the white fleece accent fabric. The Limb pattern piece has been flipped over so that the blank side faces upwards. Three additional Limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(blank)%20accent%20fabric.jpg)
 
 5. Repeat Step 3 using the main fabric. Trace two extra Limb pieces.
-![A photo of the tan fleece main fabric with the Limb pattern piece placed on it. The text on the Limb pattern piece faces upwards. Five limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(text)%20main%20fabric.jpg)
+![A photo of the tan fleece main fabric with the Limb pattern piece placed on it. The text on the Limb pattern piece faces upwards. Five Limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(text)%20main%20fabric.jpg)
 
-6. Repeat Step 4 using the main fabric. Trace two extra Limb pieces. Check that there are ten main fabric limb pieces total.
-![A photo of the tan fleece main fabric. The Limb pattern piece has been flipped over so that the blank side faces upwards. Five additional limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(blank)%20main%20fabric.jpg)
+6. Repeat Step 4 using the main fabric. Trace two extra Limb pieces. Check that there are ten main fabric Limb pieces total.
+![A photo of the tan fleece main fabric. The Limb pattern piece has been flipped over so that the blank side faces upwards. Five additional Limb pieces have been traced.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Limb%20(blank)%20main%20fabric.jpg)
 
 7. Place the Back pattern onto the main fabric. Trace its outline using the marking tool.
 ![A photo of the tan fleece main fabric with the Back pattern piece placed on it. The text on the Back pattern piece faces upwards.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Pattern%20-%20Back%20(text)%20main%20fabric.jpg)
@@ -60,9 +60,9 @@ These instructions are split into the following parts:
 ## Sewing the Limbs
 1. Use the six accent fabric Limb pieces and six main fabric Limb pieces to create six pairs. These are the legs of the bug. Use the remaining four main fabric Limb pieces to create two pairs. These are the antennae of the bug.
 ![A photo of the antennae pairs (x2) and the leg pairs (x6).](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired_LABELED.jpg)
-![A close-up photo of one of the pairs of limb pieces that shows the white fleece limb piece below the tan fleece limb piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired%2002.jpg)
+![A close-up photo of one of the pairs of Limb pieces that shows the white fleece Limb piece below the tan fleece Limb piece.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20paired%2002.jpg)
 
-  | **NOTE:** Each Limb piece has a clean side and a marked side with the traced outline. Arrange the pairs so that the clean sides touch each other and the marked sides face outwards. The marked sides will be hidden inside of the limb piece, so any marker mistakes will not be visible on the finished bug. |
+  | **NOTE:** Each Limb piece has a clean side and a marked side with the traced outline. Arrange the pairs so that the clean sides touch each other and the marked sides face outwards. The marked sides will be hidden inside of the Limb piece, so any marker mistakes will not be visible on the finished bug. |
   | ----------- |
   ![A photo of a leg pair with the tan fleece main fabric piece on top. The tan fleece fabric piece has two black ink lines drawn across it.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20piece%20with%20marker.jpg)
 
@@ -70,8 +70,8 @@ These instructions are split into the following parts:
 
 3. Thread the needle. To determine how much thread to use, start with a piece of thread that is the length of your wingspan. Use a longer or shorter piece of thread depending on how much slack feels comfortable.
 
-4. Each pair of limb pieces has a rounded tip and a slanted end. Hold the limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
-![A photo of a left hand holding the limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg)
+4. Each pair of Limb pieces has a rounded tip and a slanted end. Hold the Limb pieces in your non-dominant hand, pinching the rounded tip between pointer finger and middle finger and the slanted end between pinky finger and thumb. 
+![A photo of a left hand holding the Limb pieces as described.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20hold_LABELED.jpg)
 
 5. Beginning at the slanted end, use a backstitch to sew along the edge of the leg pair. Leave ~2mm of seam allowance. Pull the stitches tight enough to hold the pieces of fabric together but not so tight that the fabric no longer lays flat. Stop at the halfway point.
 ![A photo of the leg pair. The bottom edge of the leg pair has been stitched with purple thread.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20Limb%20pieces%20stitched%20halfway_LABELED.jpg)
@@ -115,19 +115,20 @@ These instructions are split into the following parts:
   ![A photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces, using eight pins evenly distributed around the circumference of the Belly piece. The eight pins are marked.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2002_LABELED.jpg)
   ![Another photo of all six sides of the Belly piece pinned to the corresponding sides of the connected Edge pieces. The fabric has been positioned to show the eight marked pins more clearly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBelly%20pinned%2003_LABELED.jpg)
 
-5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished bug will look like. The following images show how the leg pieces will connect to the underside of the finished bug.
-![Desc](link)
+5. Flip the connected Edge and Belly pieces over so that the seams face upwards. This is what the underside of the finished bug will look like. The following image shows the Limb pieces placed along the seams they will be sewn into on the finished bug.
 ![Desc](link)
 
-6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. baba LIMB INSERTION 
+6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again. Place all Limb pieces Locate the three Limb pieces that connect to the left side of the stink bug.
+
+7. Remove Pin 1 and create an opening between the Edge piece and the Belly piece. 
 
 [CLEAN UP FROM HERE}
 
-15. Pin the inside edge of the connected Edge pieces to the edge of the Belly piece. Insert the limb pieces so that the open-hole ends stick out. Describe how to angle them.
+15. Pin the inside edge of the connected Edge pieces to the edge of the Belly piece. Insert the Limb pieces so that the open-hole ends stick out. Describe how to angle them.
 
 [ PICTURES VERY IMPORTANT FOR THIS STEP ]
 
-16. Sew the Edge pieces, limbs, and Belly piece together using a backstitch. Remove the pins and return them to their container.
+16. Sew the Edge pieces, Limbs, and Belly piece together using a backstitch. Remove the pins and return them to their container.
 
 [ Picture ]
 
@@ -139,7 +140,7 @@ These instructions are split into the following parts:
 
 [ PICTURES VERY IMPORTANT ]
 
-19. Slowly flip the bug inside out. Poke the limbs through the 2in gap and gently pull on them. 
+19. Slowly flip the bug inside out. Poke the Limbs through the 2in gap and gently pull on them. 
 
 [ PICTURES VERY IMPORTANT, show at least 3 stages of inside-outing ]
 
