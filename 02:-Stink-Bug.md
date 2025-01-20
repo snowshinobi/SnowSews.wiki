@@ -123,7 +123,7 @@ These instructions are split into the following parts:
 
 6. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
 
-7. Locate the 3 Left Limbs. The Left Limbs slant upwards and to the left. The following image shows the Left Limbs placed along the seam allowances they will be sewn into.
+7. Locate the 3 Left Limbs. The Left Limbs slant upwards and to the left. The following image shows the Left Limbs placed along the seam allowance they will be sewn into.
 ![A photo of the 3 Left Limbs.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20layout_LABELED.jpg?raw=true)
 
 8. Remove Pin 1 (shown in Step 4) and create an opening between the Edge piece and the Belly piece. Insert one of the Left Limbs into the opening. Make sure the white side of the Limb touches the Belly piece.
@@ -135,7 +135,7 @@ These instructions are split into the following parts:
 ![A photo showing Pin 1 connecting the Edge and Belly pieces again, securing the inserted Left Limb in place.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limb%20pinned_LABELED.jpg?raw=true)
 
 10. Flip the connected Edge and Belly pieces over so that the seams face upwards. Check that the Left Limb has been inserted correctly, as shown in the following image.
-![Desc](link)
+![A photo showing the Edge and Belly pieces flipped over to show the Left Limb inserted correctly.](https://github.com/snowshinobi/SnowSews/blob/main/Images/Stinkbug%20Images/Stinkbug%20-%20Fabric%20-%20EdgeBellyLimbs%20limb%20pinned%20flipped_LABELED.jpg?raw=true)
 
 11. Flip the connected Edge and Belly pieces over so that the seam allowances face upwards again.
 
